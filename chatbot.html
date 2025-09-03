@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Chat Box</title>
+        <link rel="stylesheet" href="assets/css/chatbot.css">
+    </head>
+    <body>
+        <div id="chat-icon" onclick="toggleChat()">💬</div>
+
+        <!-- Chat Box -->
+        <div id="chat-box">
+        <div id="chat-header">
+            LEEDS AEROBOT 
+            <span onclick="toggleChat()" style="cursor:pointer; float:right;">&times;</span>
+        </div>
+        <div id="chat-messages">
+            <!-- Sample messages -->
+            <div class="message from">Hi! How can I help you?</div>
+            <div class="message to">I need some assistance.</div>
+        </div>
+        <div id="chat-input">
+            <input type="text" id="chatTextInput" placeholder="Type a message..." />
+            <button id="send-message-btn">Send</button>
+        </div>
+        </div>
+
+        <script type="module" src="assets/js/chatbot.js"> </script>
+    </body>
+</html>
