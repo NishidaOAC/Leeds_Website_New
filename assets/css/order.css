@@ -1,0 +1,197 @@
+        :root {
+            --primary-black: #121212;
+            --secondary-black: #1e1e1e;
+            --primary-red: #e63946;
+            --primary-white: #f8f9fa;
+            --secondary-white: #e9ecef;
+        }
+        
+        .logo span {
+            color: var(--primary-red);
+        }
+        
+        .page-title {
+            font-size: 32px;
+            margin: 30px 0;
+            text-align: center;
+            color: var(--primary-white);
+        }
+        
+        .orders-container {
+            background-color: var(--secondary-black);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .order-card {
+            background-color: var(--primary-black);
+            border-left: 4px solid var(--primary-red);
+            border-radius: 4px;
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+        
+        .order-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .order-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #333;
+        }
+        
+        .order-id {
+            font-weight: bold;
+            color: var(--primary-red);
+        }
+        
+        .order-date {
+            color: #aaa;
+        }
+        
+        .order-status {
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+        
+        .status-processing {
+            background-color: #ffd166;
+            color: #000;
+        }
+        
+        .status-shipped {
+            background-color: #06d6a0;
+            color: #000;
+        }
+        
+        .status-delivered {
+            background-color: #118ab2;
+            color: #fff;
+        }
+        
+        .status-cancelled {
+            background-color: #ef476f;
+            color: #fff;
+        }
+        
+        .order-details {
+            display: flex;
+            margin-bottom: 15px;
+        }
+        
+        .order-image {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-right: 15px;
+        }
+        
+        .product-info h4 {
+            margin: 0 0 5px 0;
+            color: var(--primary-white);
+        }
+        
+        .product-info p {
+            margin: 0;
+            color: #aaa;
+        }
+        
+        .order-summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            padding-top: 10px;
+            border-top: 1px solid #333;
+        }
+        
+        .order-total {
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .order-actions .btn {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        
+        .btn-view {
+            background-color: var(--primary-white);
+            color: var(--primary-black);
+        }
+        
+        .btn-track {
+            background-color: var(--primary-red);
+            color: var(--primary-white);
+        }
+        
+        .btn-reorder {
+            background-color: transparent;
+            border: 1px solid var(--primary-red);
+            color: var(--primary-red);
+        }
+        
+        .empty-orders {
+            text-align: center;
+            padding: 50px 0;
+            color: #aaa;
+        }
+        
+        .empty-orders h3 {
+            color: var(--primary-white);
+            margin-bottom: 15px;
+        }
+        
+        .btn-shop {
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: var(--primary-red);
+            color: var(--primary-white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .order-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .order-status {
+                margin-top: 10px;
+            }
+            
+            .order-summary {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .order-actions {
+                margin-top: 15px;
+                width: 100%;
+            }
+            
+            .order-actions .btn {
+                display: block;
+                width: 100%;
+                margin: 5px 0;
+            }
+        }
+
+        

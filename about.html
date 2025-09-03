@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <meta name="author" content="">
+    <meta name="description" content="Leeds Aerospace specializes in trading high-quality aircraft and aeroplane parts. Serving aviation companies with reliable aerospace components globally.">
+    <meta name="keywords" content="aircraft parts supplier, airplane parts trading company, aerospace components distributor, aviation spare parts, aircraft MRO parts, certified airplane parts, Boeing parts, Airbus spares, avionics supplier, aircraft maintenance components, Leeds Aerospace">
+    <meta name="robots" content="index, follow">
+    <!-- Favicon and touch Icons -->
+    <link href="assets/images/preloader-logo.jpeg" rel="shortcut icon" type="image/png">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="assets/img/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72">
+    <link href="assets/img/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114">
+    <link href="assets/img/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144">      
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- Page Title -->
+        <title>Leeds Aerospace | Aircraft Parts Supplier & Aerospace Components Distributor</title>
+    <!-- Styles Include -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/popup.css">
+    <!-- <link rel="stylesheet" href="assets/css/ribbon.css" /> -->
+    <!-- In <head> -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+</head>
+
+
+<body>
+        <div id="preloader" class="preloader">
+            <img src="./assets/images/leeds_loading_4.gif" alt="Loading..." class="preloader__image">
+        </div>      
+        <!-- Color Mode Switcher -->
+        <div id="mode_switcher">
+            <span><i class="bi bi-moon-fill"></i></span>	
+        </div> 
+        <div id="chat-icon" onclick="toggleChat()">💬</div>
+
+        <!-- Chat Box -->
+        <div id="chat-box">
+            <div id="chat-header">
+                LEEDS AEROBOT
+                <span onclick="toggleChat()" style="cursor:pointer; float:right;">&times;</span>
+            </div>
+
+            <div id="chat-messages">
+                <!-- Sample messages -->
+                <div class="message from">Hi! How can I help you?</div>
+                <div class="message to">I need some assistance.</div>
+            </div>
+
+            <div id="default-questions"></div>
+
+            <div id="chat-input">
+                <input type="text" id="chatTextInput" placeholder="Type a message..." />
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+
+        <div id="chatbot-container"></div>
+        <!-- Main Header -->
+        <header class="header">
+            <div class="header-top">
+                <div class="container-fluid pe-4">
+
+                    <div class="event-ticker" style="background: transparent; color: rgb(255, 175, 209); padding: 8px 0; font-size: 14px;">
+                        <div class="container text-center" style="overflow: hidden;">
+                            <div class="ticker-content">
+                            <span class="fw-bold me-3">UPCOMING:</span>
+                            LEEDS AEROSPACE  is exhibiting in  AVIATION AFRICA SUMMIT & EXHBITION 2025 – 4TH & 5TH SEP 2025, - Radisson Blu Hotel & Convention Centre, Kigali Rwanda.( BOOTH NO 73)
+                            <a href="blog.html" style="color: #ff0724; text-decoration: none; transition: all 0.1s ease;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">More Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="header-top--inner d-none d-xl-flex justify-content-between align-items-center flex-wrap">
+                        <!-- Left Box -->
+                        <div class="left-box d-flex align-items-center">
+                            <ul class="info-list">
+                                <li><a href="mailto:aog@leedsaerospace.com"><span class="icon bi bi-envelope-fill"></span>aog@leedsaerospace.com</a></li>
+                                <!-- <li><a href="#"><span class="icon bi bi-clock"></span>8.00am - 05.00pm</a></li> -->
+                                <li><a href="#"><span class="icon bi bi-geo-alt-fill"></span>PREMISE #S202/06, ASC, MBRAH, NEAR AL MAKTOUM AIRPORT, DUBAI SOUTH, UNITED ARAB EMIRATES</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Right Box -->
+                        <div class="right-box d-flex align-items-center">
+                            <!-- Social Box -->
+                           
+                            <div class="social-box">   
+                                <ul>
+                                    <li>
+                                        <a href="faq.html" rel="noopener noreferrer">
+                                            <i class="bi bi-question-circle"></i></h2>
+                                        </a>
+                                    </li>
+                                    
+                                    <li>
+                                        <a href="https://x.com/Leedsaerospace" target="_blank" rel="noopener noreferrer">
+                                            <i class="bi bi-twitter-x"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.instagram.com/leeds_aerospace/profilecard/?igsh=MTk0ZXNwemJsOG1jeg==" target="_blank" rel="noopener noreferrer">
+                                            <i class="bi bi-instagram"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.linkedin.com/company/leeds-aerospace/" target="_blank" rel="noopener noreferrer">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </li>
+                                    
+                                    <li id="cartItem" style="display: none;">
+                                        <a href="cart.html" crel="noopener noreferrer">
+                                            <i class="bi bi-cart"></i>
+                                        </a>
+                                    </li>
+
+                                    <li id="ordersItem">
+                                        <a href="orders.html" rel="noopener noreferrer" title="My Orders">
+                                            <i class="bi bi-bag"></i>
+                                        </a>
+                                    </li>
+
+                                    <li id="userMenu">
+                                        <a id="userLink" href="login.html" rel="noopener noreferrer">
+                                            <i class="bi bi-person-circle"></i>
+                                            <span id="loginText">Login</span>
+                                        </a>
+                                    </li>
+                                    
+                                    <li id="logoutItem" style="display: none;">
+                                        <a href="#" onclick="logout()" rel="noopener noreferrer" title="Logout">
+                                            <i class="bi bi-box-arrow-right"></i>
+                                        </a>
+                                    </li>
+
+                                    <li class="social-box-mobile d-block d-xl-none">
+                                        <ul>
+                                            <li>
+                                                <a href="http://localhost:4200/" rel="noopener noreferrer">
+                                                    <i class="bi bi-person-circle"></i>
+                                                    <span id="loginText">Login</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://x.com/Leedsaerospace" target="_blank" rel="noopener noreferrer">
+                                                    <i class="bi bi-twitter-x"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.instagram.com/leeds_aerospace/profilecard/?igsh=MTk0ZXNwemJsOG1jeg==" target="_blank" rel="noopener noreferrer">
+                                                    <i class="bi bi-instagram"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.linkedin.com/company/leeds-aerospace/" target="_blank" rel="noopener noreferrer">
+                                                    <i class="bi bi-linkedin"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="cart.html" target="_blank" rel="noopener noreferrer">
+                                                    <i class="bi bi-cart"></i>
+                                                </a>
+                                            </li>
+                                            
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Lower Bar -->
+            <div class="header-inner">
+                <div class="container-fluid pe-0">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <!-- Left Part -->
+                        <div class="header_left_part d-flex align-items-center">
+                            <div class="logo">
+                                <a href="index.html" class="light_logo"><img src="assets/images/leedslogo-icon-red (2).svg" alt="logo" style="width: 160px;"></a>
+                            </div>
+                        </div>
+    
+                        <!-- Right Part -->
+                        <div class="header_right_part d-flex align-items-center">
+                            <div class="mainnav d-none d-xl-block">
+                                <ul class="main-menu">
+                                    <li class="menu-item menu-item-has-children"><a href="parts.html">Products & Solutions</a>
+                                        <ul class="sub-menu">
+                                            <li class="menu-item"><a href="parts.html">Explore Products</a></li>
+                                            <li class="menu-item"><a href="component_sale.html">Outright Component Sale</a></li>
+                                            <li class="menu-item"><a href="exchange.html">Exchange And Flat Exchange</a></li>
+                                            <li class="menu-item"><a href="repair.html">Repair Management</a></li>
+                                            <li class="menu-item"><a href="material.html">Maintenance Check Material support </a></li>
+                                            <li class="menu-item"><a href="tooling.html">Aircraft Tooling</a></li>
+                                            <li class="menu-item"><a href="support.html">Ground Support Equipment</a></li>
+                                        </ul>
+                                    </li> 
+                                    <li class="menu-item menu-item-has-children"><a href="about.html">About Us</a> 
+                                        <ul class="sub-menu">
+                                            <li class="menu-item"><a href="quality.html">Quality</a></li>
+                                            <li class="menu-item"><a href="authDistributionship.html">Authorized Distributionship</a></li>
+                                            <li class="menu-item"><a href="blog.html">Blog</a></li>
+                                            <li class="menu-item"><a href="gallery.html">Gallery</a></li>
+                                           
+                                        </ul>
+                                    </li> 
+                                    <li class="menu-item" id="auth-menu-item"><a  href="category-list.html" id="auth-link">Leeds Aerovault</a></li>
+                                    <!-- Add KJUR library from CDN -->
+                                    <script src="https://cdnjs.cloudflare.com/ajax/libs/jsrsasign/10.5.25/jsrsasign-all-min.js"></script>
+                                    <li class="menu-item"><a href="career.html">Careers</a></li>      
+                                    <li class="menu-item"><a href="contact.html">Contact</a></li>   
+                                    <!-- <li class="menu-item"><a href="login.html">Login</a></li>   
+                                    <li class="menu-item"><a href="orders.html">Orders</a></li> -->
+                                </ul>
+                                <div class="aside_info_inner mobile_view">
+                                    <div class="social_sites_mobile">
+                                        <ul class="d-flex align-items-center">
+                                            <li id="scndcartItem" style="display: none;">
+                                                <a href="cart.html" crel="noopener noreferrer">
+                                                    <i class="bi bi-cart"></i>
+                                                </a>
+                                            </li>
+
+                                            <li id="scndordersItem">
+                                                <a href="orders.html" rel="noopener noreferrer" title="My Orders">
+                                                    <i class="bi bi-bag"></i>
+                                                </a>
+                                            </li>
+
+                                            <li id="userMenu">
+                                                <a id="scnduserLink" href="login.html" rel="noopener noreferrer">
+                                                    <i class="bi bi-person-circle"></i>
+                                                </a>
+                                            </li>
+                                            
+                                            <li id="scndlogoutItem" style="display: none;">
+                                                <a href="#" onclick="logout()" rel="noopener noreferrer" title="Logout">
+                                                    <i class="bi bi-box-arrow-right"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="social_sites_mobile">
+                                        <ul class="d-flex align-items-center">
+                                            <li>
+                                                <a href="https://x.com/Leedsaerospace" rel="noopener noreferrer" target="_blank">
+                                                    <i class="bi bi-twitter-x"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.instagram.com/leeds_aerospace/profilecard/?igsh=MTk0ZXNwemJsOG1jeg==" rel="noopener noreferrer" target="_blank">
+                                                    <i class="bi bi-instagram"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.linkedin.com/company/leeds-aerospace/" rel="noopener noreferrer" target="_blank">
+                                                    <i class="bi bi-linkedin"></i>
+                                                </a>
+                                            </li>
+                                            <!-- <li>
+                                                <a href="cart.html" rel="noopener noreferrer">
+                                                    <i class="bi bi-cart"></i>
+                                                </a>
+                                            </li> -->
+                                            <!-- <li id="userMenu">
+                                                <a id="userLink" href="login.html" rel="noopener noreferrer">
+                                                    <i class="bi bi-person-circle"></i>
+                                                </a>
+                                            </li> -->
+                                        </ul>
+                                    </div>
+                                    <div class="aside_info_inner_box" style="margin-left: 30px;">
+                                        <div class="wptb-office">
+                                            <div class="wptb-item--inner">
+                                                <div class="wptb-item--subtitle">
+                                                    just a call away &nbsp;:  
+                                                </div>
+                                                <h5 class="wptb-item--title"><a href="tel:+971585786285">+971 585 786 285</a></h5>
+                                            </div>
+                                        </div>
+                        
+                                        <div class="wptb-office">
+                                            <div class="wptb-item--inner">
+                                                <div class="wptb-item--subtitle">
+                                                    Mail on its way &nbsp;:
+                                                </div>
+                                                <h5 class="wptb-item--title"><a href="mailto:aog@leedsaerospace.com">aog@leedsaerospace.com</a></h5>
+                                            </div>
+                                        </div>
+                        
+                                        <div class="wptb-office">
+                                            <div class="wptb-item--inner">
+                                                <div class="wptb-item--subtitle">
+                                                    VISIT OUR WORKSHOP &nbsp;:
+                                                </div>
+                                                <h5 class="wptb-item--title"><a href="#">PREMISE #S202/06, ASC, MBRAH, NEAR AL MAKTOUM AIRPORT, DUBAI SOUTH, UNITED ARAB EMIRATES</a></h5>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div class="wptb-icon-box1 live-chat d-none d-md-block">
+                                <div class="wptb-item--inner flex-start">
+                                    <div class="wptb-item--icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="35" viewBox="0 0 36 35" fill="none">
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M22.9268 20.5991C22.0141 19.6831 20.5336 19.6823 19.6201 20.5991L19.6172 20.602C19.143 21.0779 18.3743 21.0784 17.9003 20.6027C17.0858 19.7854 16.0287 18.7244 15.2142 17.907C14.7402 17.4313 14.7407 16.6599 15.215 16.1839L15.2179 16.181C16.1313 15.2643 16.1306 13.7785 15.2179 12.8625C14.8047 12.4478 14.34 11.9815 13.9055 11.5454C13.379 11.0159 12.6635 10.719 11.9183 10.7189C11.1726 10.7193 10.4578 11.0162 9.93062 11.5452L9.0091 12.4701C7.85245 13.6309 7.53171 15.3883 8.20291 16.8846L8.20482 16.8899C10.2592 21.2294 14.4347 25.4234 18.9171 27.5713L18.9197 27.5729C20.4104 28.2635 22.167 27.9506 23.3269 26.7907C23.6323 26.5134 23.9421 26.2035 24.2394 25.9053C24.7665 25.3762 25.0623 24.6589 25.0628 23.9105C25.0626 23.1626 24.7668 22.4445 24.2392 21.9161C23.8047 21.4801 23.34 21.0137 22.9268 20.5991ZM22.1323 21.3964L23.4447 22.7135C23.7612 23.0311 23.9383 23.4616 23.9382 23.9103C23.9386 24.3596 23.7603 24.7899 23.4441 25.1072C23.1573 25.3951 22.8583 25.6962 22.558 25.9683L22.5374 25.988C21.7113 26.817 20.4586 27.0414 19.3974 26.551C15.1422 24.511 11.1759 20.5317 9.22594 16.417C8.74891 15.3487 8.97887 14.0955 9.80433 13.2682L10.7259 12.3433C11.042 12.026 11.4708 11.8471 11.9185 11.8475C12.3656 11.8474 12.7945 12.0251 13.111 12.3428L14.4234 13.6599C14.8974 14.1356 14.8969 14.907 14.4226 15.383L14.4197 15.3858C13.5063 16.3026 13.5065 17.789 14.4197 18.7044L17.1058 21.4001C18.0179 22.3166 19.499 22.3168 20.4125 21.4001L20.4154 21.3972C20.8896 20.9212 21.6577 20.9213 22.1323 21.3964Z" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5625 15.8068C19.494 15.8068 20.25 16.5655 20.25 17.5003C20.25 17.8119 20.502 18.0648 20.8125 18.0648C21.123 18.0648 21.375 17.8119 21.375 17.5003C21.375 15.9423 20.115 14.6777 18.5625 14.6777C18.252 14.6777 18 14.9306 18 15.2423C18 15.5539 18.252 15.8068 18.5625 15.8068Z" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5625 12.4196C21.357 12.4196 23.625 14.6957 23.625 17.5002C23.625 17.8118 23.877 18.0647 24.1875 18.0647C24.498 18.0647 24.75 17.8118 24.75 17.5002C24.75 14.0725 21.978 11.2905 18.5625 11.2905C18.252 11.2905 18 11.5434 18 11.855C18 12.1667 18.252 12.4196 18.5625 12.4196Z" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5625 9.03235C23.2189 9.03235 27 12.827 27 17.5001C27 17.8117 27.252 18.0646 27.5625 18.0646C27.873 18.0646 28.125 17.8117 28.125 17.5001C28.125 12.2038 23.8399 7.90332 18.5625 7.90332C18.252 7.90332 18 8.15622 18 8.46784C18 8.77945 18.252 9.03235 18.5625 9.03235Z" fill="white"/>
+                                        </svg>
+                                    </div>
+                                    <div class="wptb-item--holder">
+                                        <p class="wptb-item--description">24x7 AOG DESK</p>
+                                        <h5 class="wptb-item--title"> <a href="tel:+455787891155">+ 971 585 786 285</a></h5>
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div class="aside_open d-none d-xl-block">
+                                <div class="aside-open--inner">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+    
+                            <button type="button" class="mr_menu_toggle d-xl-none">
+                                <i class="bi bi-list"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header> 	
+
+        <!-- Mobile Responsive Menu -->
+        <div class="mr_menu">
+            <button type="button" class="mr_menu_close"><i class="bi bi-x-lg"></i></button>
+            <div class="logo"></div> <!-- Keep this div empty. Logo will come here by JavaScript -->
+            <div class="mr_navmenu"></div> <!-- Keep this div empty. Menu will come here by JavaScript -->
+        </div>
+
+        <div class="aside_info_wrapper">
+            <button class="aside_close"><i class="bi bi-x-lg"></i></button>
+            <div class="aside_logo">
+                <a href="index.html"><img src="assets/images/leedslogo-icon-red.svg" alt="logo"  style="width: 200px;"></a>
+            </div>
+            <div class="aside_info_inner">
+    
+                <p>No delays. No downtime. Just seamless aviation support. </p>
+    
+                <div class="aside_info_inner_box">
+                    <div class="wptb-office">
+                        <div class="wptb-item--inner">
+                            <div class="wptb-item--subtitle">
+                                just a call away &nbsp;:  
+                            </div>
+                            <h5 class="wptb-item--title"><a href="tel:+971585786285">+971 585 786 285</a></h5>
+                        </div>
+                    </div>
+    
+                    <div class="wptb-office">
+                        <div class="wptb-item--inner">
+                            <div class="wptb-item--subtitle">
+                                Mail on its way &nbsp;:
+                            </div>
+                            <h5 class="wptb-item--title"><a href="mailto:aog@leedsaerospace.com">aog@leedsaerospace.com</a></h5>
+                        </div>
+                    </div>
+    
+                    <div class="wptb-office">
+                        <div class="wptb-item--inner">
+                            <div class="wptb-item--subtitle">
+                                VISIT OUR WORKSHOP &nbsp;:
+                            </div>
+                            <h5 class="wptb-item--title"><a href="#">PREMISE #S202/06, ASC, MBRAH, NEAR AL MAKTOUM AIRPORT, DUBAI SOUTH, UNITED ARAB EMIRATES</a></h5>
+                    </div>
+                </div>
+                </div>
+                <div class="social_sites">
+                    <ul class="d-flex align-items-center">
+                        <li>
+                            <a href="https://x.com/Leedsaerospace" rel="noopener noreferrer" target="_blank">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/leeds_aerospace/profilecard/?igsh=MTk0ZXNwemJsOG1jeg==" rel="noopener noreferrer" target="_blank">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/company/leeds-aerospace/" rel="noopener noreferrer" target="_blank">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="cart.html" rel="noopener noreferrer">
+                                <i class="bi bi-cart"></i>
+                            </a>
+                        </li>
+                        <li id="userMenu">
+                            <a id="userLink" href="login.html" rel="noopener noreferrer">
+                                <i class="bi bi-person-circle"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            fetch("footer.html")
+                .then(response => response.text())
+                .then(data => document.getElementById("footer-container").innerHTML = data);
+        });
+    </script>
+    <!-- Main Wrapper-->
+    <main class="wrapper">
+        <!-- Page Header -->
+        <div class="wptb-page-heading" style="background-image: url('assets/images/about/hyper-detailed-cinematic-cargo-plane-background.jpg');">
+            <div class="container">
+                <div class="wptb-item--inner">
+                    <h2 class="wptb-item--title ">About Us</h2>
+                    <div class="wptb-breadcrumb-wrap">
+                        <ul class="wptb-breadcrumb">
+                            <li><a href="#">Home</a></li>
+                            <li><span>About Us</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Intro -->
+        <section class="wptb-intro-one pd-bottom-50">
+            <div class="container">
+                <!-- Single Image -->
+                <div class="wptb-image-single mb-4 d-inline-block wow fadeInUp">
+                    <div class="wptb-item--inner">
+                        <div class="wptb-item--image">
+                            <!-- <img src="assets/img/background/bg-11.jpg" alt="img"> -->
+                            <img src="assets/images/about/7xm.xyz600954.jpg" alt="img" style="width: 1500px;">
+                        </div>
+                    </div>
+                </div>
+
+                <!--------------------About leedaerospace----------------------------------------------->
+
+                <div class="wptb-heading mb-0 mt-3">
+                    <div class="wptb-item--inner">
+                        <h1 class="wptb-item--title"> About LeedsAerospace</h1>
+
+                        <p class="wptb-item--description">
+                            In the ever-evolving sphere of aviation, <b>Leeds Aerospace</b> stands as a paragon of
+                            <b>unwavering
+                                excellence and precision engineering,</b> committed to the meticulous provisioning of
+                            <b>high-calibre aircraft components and bespoke aviation solutions.</b> With our
+                            <b>principal
+                                headquarters in the United Kingdom,</b> complemented by a <b>strategically positioned
+                                branch in the
+                                United Arab Emirates,</b> we extend our services to <b>elite airlines, distinguished
+                                Maintenance
+                                Repair and Overhaul (MRO) entities, and preeminent leasing conglomerates</b> across the
+                            globe.
+                        </p>
+
+                        <h5 class="text-one mt-2 mb-4">
+                            Holding the prestigious <b> ASA-100, FAA AC 00-56B, and ISO 9001:2015 certifications,</b>
+                            Leeds
+                            Aerospace epitomises the <b>gold standard in aviation supply chain excellence.</b> Our
+                            <b>Dubai-based
+                                hub,</b> strategically nestled near <b>Al Maktoum International Airport (DWC),</b>
+                            serves as an
+                            unparalleled conduit for the <b>expedited dispatch of aerospace essentials</b>
+                        </h5>
+
+                        <p class="wptb-item--description">
+                            With a doctrine deeply entrenched in <b>efficacy, scrupulous precision, and an unwavering
+                                allegiance to customer satisfaction,</b>
+                            Leeds Aerospace remains <b>a stalwart ally in sustaining the operational readiness of
+                                global aviation fleets.</b> Our round-the-clock <b>AOG support,</b> coupled with our
+                            meticulously maintained
+                            in-house inventory, ensures that we not only meet but surpass the expectations of an
+                            industry predicated upon
+                            <b>uncompromising precision and dependability.</b>
+                        </p>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </section>
+
+        <!-- Funfacts -->
+        <div class="wptb-funfacts-one mr-top-25">
+            <div class="container">
+                <div class="wptb-funfacts--inner mb-0">
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                            <div class="wptb-counter1 style1 wow skewIn">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--icon">
+                                        <i class="bi bi-people" style="font-size:50px; color:white;"></i>
+                                    </div>
+                                    
+                                    <div class="wptb-item--holder">
+                                        <div class="wptb-item--text">CUSTOMERS</div>
+                                        <div class="wptb-item--value"><span class="odometer" style="font-size: 35px;"
+                                                data-count="200"></span><span class="suffix" style="font-size: 35px;">+</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                            <div class="wptb-counter1 style1 wow skewIn">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--icon">
+                                        <i class="bi bi-truck" style="font-size:50px; color:white;"></i>
+                                    </div>
+                                    
+                                    
+                                    <div class="wptb-item--holder">
+                                        <div class="wptb-item--text">SHIPMENTS DELIVERED</div>
+                                        <div class="wptb-item--value"><span class="odometer" style="font-size: 35px;"
+                                                data-count="1500"></span><span class="suffix" style="font-size: 35px;">+</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="wptb-counter1 style1 wow skewIn">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--icon">
+                                        <i class="bi bi-wrench" style="font-size:50px; color:white;"></i>
+                                    </div>
+                                    
+                                    <div class="wptb-item--holder">
+                                        <div class="wptb-item--text">CONTRACTED REPAIR STATIONS</div>
+                                        <div class="wptb-item--value"><span class="odometer" style="font-size: 35px;"
+                                                data-count="250"></span><span class="suffix" style="font-size: 35px;">+</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="wptb-counter1 style1 wow skewIn">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--icon">
+                                        <i class="bi bi-box-seam" style="font-size:50px; color:white;"></i>
+                                    </div>
+                                    
+                                    <div class="wptb-item--holder">
+                                        <div class="wptb-item--text">Inventory in Stock</div>
+                                        <div class="wptb-item--value"><span class="odometer" style="font-size: 35px;"
+                                                data-count="100"></span><span class="suffix" style="font-size: 35px;">K</span><span class="suffix" style="font-size: 35px;">+</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--------ends Funfacts-->
+        <!-- <section> -->
+        <br>
+        <!-- </section> -->
+
+        <!--------------------------------------- Why Choose  LeedsAerospace --------------------------------------------------------->
+
+
+        <section class="wptb-service-two pt-0 bg-image" style="background-image: url('assets/images/home/6.png');">
+            <div class="container">
+                <div class="wptb-heading">
+                    <div class="wptb-item--inner text-center">
+                        <h6 class="wptb-item--subtitle">
+                            Our Service List
+                        </h6>
+                        <h1 class="wptb-item--title"> Why Choose Leeds<span>Aerospace...</span></h1>
+                        <div class="wptb-item--divider"></div>
+                    </div>
+                </div>
+
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-sm-6 pe-lg-5">
+                        <!-- Iconbox Start -->
+                        <div class="wptb-icon-box2 style2 text-lg-end wow fadeInRight">
+                            <div class="wptb-item--inner">
+                                <div class="wptb-item--holder">
+                                    <div class="wptb-item--icon">
+                                        <i class="fas fa-wrench fa-2x"></i>
+                                    </div>
+                                    <h3 class="wptb-item--title">Outright Component Sale</h3>
+                                    <p class="wptb-item--description mb-0">
+                                        Leeds Aerospace offers outright sales of high-quality, fully certified aircraft
+                                        components, providing a seamless procurement solution for airlines, MROs, and
+                                        leasing companies. Through outright sales, you can purchase components directly
+                                        ensuring full ownership of the part.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Iconbox Start -->
+                        <div class="wptb-icon-box2 style2 text-lg-end wow fadeInRight">
+                            <div class="wptb-item--inner">
+                                <div class="wptb-item--holder">
+                                    <div class="wptb-item--icon">
+                                        <!-- <img src="assets/images/services/servicesample.png" alt="img"> -->
+                                        <i class="fas fa-recycle fa-2x"></i>
+                                    </div>
+                                    <h3 class="wptb-item--title">Exchange and Flat Exchange</h3>
+                                    <p class="wptb-item--description mb-0">
+                                        At Leeds Aerospace, we offer flexible exchange programs, including standard
+                                        exchange and flat exchange, to support airlines, MROs, and leasing companies
+                                        with cost-effective and efficient component solutions.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Iconbox Start -->
+                        <div class="wptb-icon-box2 style2 text-lg-end wow fadeInRight">
+                            <div class="wptb-item--inner">
+                                <div class="wptb-item--holder">
+                                    <div class="wptb-item--icon">
+                                        <i class="fas fa-tools fa-2x"></i>
+                                        <!-- <img src="assets/images/services/servicesample.png" alt="img"> -->
+                                    </div>
+                                    <h3 class="wptb-item--title">Repair Management</h3>
+                                    <p class="wptb-item--description mb-0">
+                                        Leeds Aerospace provides comprehensive repair management solutions through a
+                                        global network of EASA- and FAA-certified repair facilities. We take full
+                                        responsibility for managing the entire repair process, ensuring cost-effective,
+                                        high-quality, and timely repairs for your aircraft components.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-sm-6 d-none d-lg-block">
+                        <!-- Single Image -->
+                        <div class="wptb-image-single slide-bottom-to-top">
+                            <div class="wptb-item--inner">
+                                <div class="wptb-item--image">
+                                    <img style="height: 800px;" src="assets/images/home/DALL·E 2025-03-10 08.15.03 - A detailed X-ray blueprint of a commercial passenger airplane, top-down view. The image showcases the internal structure, including the cockpit, seati.webp" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-sm-6 ps-lg-5">
+                        <!-- Iconbox Start -->
+                        <div class="wptb-icon-box2 style2 wow fadeInLeft">
+                            <div class="wptb-item--inner">
+                                <div class="wptb-item--holder">
+                                    <div class="wptb-item--icon">
+                                        <!-- <img src="assets/images/services/servicesample.png" alt="img"> -->
+                                        <i class="fas fa-box-open fa-2x"></i>
+                                    </div>
+                                    <h3 class="wptb-item--title">Maintenance Check Material support </h3>
+                                    <p class="wptb-item--description mb-0">
+                                        During scheduled maintenance check, we manage your pre-load needs all types of
+                                        expendables and consumables efficiently—just specify what, when, and where, and
+                                        we'll ensure timely delivery to your maintenance provider.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Iconbox Start -->
+                        <div class="wptb-icon-box2 style2 wow fadeInLeft">
+                            <div class="wptb-item--inner">
+                                <div class="wptb-item--holder">
+                                    <div class="wptb-item--icon">
+                                        <!-- <img src="assets/images/services/servicesample.png" alt="img"> -->
+                                        <i class="fas fa-plane-departure fa-2x"></i>
+                                    </div>
+                                    <h3 class="wptb-item--title">Aircraft Tooling</h3>
+                                    <p class="wptb-item--description mb-0">
+                                        Leeds Aerospace offers a comprehensive range of tools and equipment designed to
+                                        meet the specific needs of aircraft maintenance, repair, and overhaul (MRO)
+                                        operations. We provide the right tools to ensure that maintenance tasks are
+                                        completed efficiently, safely, and in compliance with industry standards.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Iconbox Start -->
+                        <div class="wptb-icon-box2 style2 wow fadeInLeft">
+                            <div class="wptb-item--inner">
+                                <div class="wptb-item--holder">
+                                    <div class="wptb-item--icon">
+                                        <i class="fas fa-truck fa-2x"></i>
+                                        <!-- <img src="assets/images/services/servicesample.png" alt="img"> -->
+                                    </div>
+                                    <h3 class="wptb-item--title">Ground Support Equipment</h3>
+                                    <p class="wptb-item--description mb-0">
+                                        Leeds Aerospace provides comprehensive Ground Support Equipment (GSE) to ensure
+                                        that your aircraft operations are carried out safely and efficiently on the
+                                        ground. Our range of high-quality GSE includes everything from power units and
+                                        towing solutions to access equipment, all designed to streamline your
+                                        maintenance processes.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section>
+
+        </section>
+
+
+
+
+
+        <!-- Details Content -->
+        <section class="blog-details pd-bottom-100">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-12 col-md-8 pe-md-5">
+                        <div class="blog-details-inner">
+                            <div class="post-content">
+                                <div class="post-header">
+                                    <h2 class="post-title">LeedsAerospace - <span style="  color: red;
+    font-weight: bold;">AUTHORIZED DISTRIBUTIONSHIP</span></h2>
+
+                                    <!-- <div class="wptb-item--meta d-flex align-items-center gap-4">
+                                            <div class="wptb-item wptb-item--author"><a href="#"><i class="bi bi-pencil-square"></i> <span>Marina Willums</span></a></div>
+                                            <div class="wptb-item wptb-item--date"><a href="#"><i class="bi bi-calendar3"></i> <span>March 28, 2022</span></a></div>
+                                            <div class="wptb-item wptb-item--comments"><a href="#comments"><i class="bi bi-chat-square-text"></i> <span>2k</span></a></div>
+                                            <div class="wptb-item wptb-item--hits"><a href="#"><i class="bi bi-eye"></i> <span>1.38k</span></a></div>
+                                        </div> -->
+                                </div>
+
+                                <div class="intro">
+                                    <p style="text-align: justify;">Leeds Aerospace proudly holds the esteemed
+                                        designation of an authorized distributor of Saint-Gobain Tapes, a globally
+                                        renowned leader in advanced adhesive technologies. Our partnership grants us
+                                        access to an extensive portfolio of high-performance tapes, meticulously
+                                        engineered to meet the rigorous demands of the aerospace industry.
+                                        Among the distinguished products we offer is Relink 2318B, a premium-grade
+                                        adhesive tape specifically designed for carpet installation within aircraft
+                                        cabins. This superior solution boasts exceptional adhesion to both carpets and
+                                        composite flooring while ensuring residue-free removability, thereby preserving
+                                        the integrity of the underlying surfaces.
+                                        Additionally, our range encompasses specialized cargo compartment tapes,
+                                        purpose-built to withstand the unique environmental challenges of aircraft cargo
+                                        holds. These tapes offer unparalleled durability, and compliance with stringent
+                                        aviation safety regulations, making them indispensable for sealing, insulation,
+                                        and structural reinforcement applications.
+                                        Explore a comprehensive range of aviation and non-aviation tapes from Biolink
+                                        through Leeds Aerospace, we offer cutting-edge solutions at the most competitive
+                                        prices in the market. Trust us to deliver superior quality, reliability, and
+                                        performance for all your adhesive needs.
+                                    </p>
+                                </div>
+                                <h2> Related Documents: </h2>
+                                <ul class="point-order">
+                                    <li>
+                                        <i class="bi bi-check2-all"></i>
+                                        <a href="https://approval-management-data-s3.s3.ap-south-1.amazonaws.com/images/Leeds+Aerospace+Certificates/aircraft+flooring+solutions+-+application+guidance+(1).pdf" target="_blank" rel="noopener noreferrer">Aircraft flooring solutions - General guidance</a>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-all"></i>
+                                        <a href="https://approval-management-data-s3.s3.ap-south-1.amazonaws.com/images/Leeds+Aerospace+Certificates/Biolink-relink-2318-b-Double-Coated-Adhesive-Tape-EU-TDS-258621.pdf" target="_blank" rel="noopener noreferrer">Biolink® relink 2318 b Double Coated Adhesive Tape EU (TDS) | Saint-Gobain</a>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-all"></i>
+                                        <a href="https://approval-management-data-s3.s3.ap-south-1.amazonaws.com/images/Leeds+Aerospace+Certificates/relink+carpet+tapes+-+sales+argumentation+(1).pdf" target="_blank" rel="noopener noreferrer">Biolink Carpet Solutions - sales argumentation</a>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-all"></i>
+                                        <a href="https://approval-management-data-s3.s3.ap-south-1.amazonaws.com/images/Leeds+Aerospace+Certificates/Distributor+authorisation+letter+(2).pdf" target="_blank" rel="noopener noreferrer">Distribrutor Authorisation Letter</a>
+                                    </li>
+                                </ul>
+
+
+
+                                <style>
+                                    @media (max-width: 768px) {
+                                        .accreditation-columns {
+                                            flex-direction: column;
+                                        }
+
+                                        .accreditation-item {
+                                            flex: 1 1 100%;
+                                        }
+
+                                        .section-header h2 {
+                                            font-size: 1.5em;
+                                        }
+                                    }
+
+                                    @media (max-width: 480px) {
+                                        .section-header span {
+                                            font-size: 1em;
+                                        }
+
+                                        .section-header h2 {
+                                            font-size: 1.2em;
+                                        }
+
+                                        .accreditation-item {
+                                            padding: 15px;
+                                        }
+                                    }
+                                </style>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+        <!-- End Details Content -->
+        <!-- Quality Details Content -->
+        <section class="blog-details pd-bottom-100">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-9 col-md-8 pe-md-5">
+                        <div class="blog-details-inner">
+                            <div class="post-content">
+                                <div class="post-header">
+                                    <h2 class="post-title">LeedsAerospace - Quality You can Trust</h2>
+                                   
+                                </div>
+
+                                <div class="intro">
+                                    <p>At Leeds Aerospace, quality is our top priority. As an ASA 100, FAA AC 00-56, and
+                                        ISO 9001:2015 certified company, we ensure that every component meets the
+                                        highest industry standards. Our stringent quality control processes, skilled
+                                        workforce, and comprehensive inspection protocols guarantee safety, reliability,
+                                        and compliance with aviation. we adhere to the highest aviation industry
+                                        standards, ensuring that every component we supply meets rigorous regulatory and
+                                        safety requirements.</p>
+                                </div>
+
+                               
+
+                                <div class="fulltext">
+                                    
+                                    <ul class="point-order" style="font-size: 16px">
+                                        <li style="font-size: 16px;"><i class="bi bi-1-circle"></i> Regulatory
+                                            Compliance – Our stringent processes ensure full traceability and adherence
+                                            to industry regulations, aiding in maintenance record-keeping and tracking.
+                                        </li>
+                                        <li style="font-size: 16px;"><i class="bi bi-2-circle"></i> Comprehensive
+                                            Inspection – All aviation parts, components, and systems undergo meticulous
+                                            examination for wear, damage, or potential issues before being delivered.
+                                        </li>
+                                        <li style="font-size: 16px;"><i class="bi bi-3-circle"></i> Quality Control –
+                                            Our stringent quality control protocols guarantee that every repaired or
+                                            overhauled component meets the necessary criteria for optimal performance.
+                                        </li>
+                                        <li style="font-size: 16px;"><i class="bi bi-4-circle"></i> Skilled Workforce –
+                                            Our team of highly trained professionals have undergone extensive training
+                                            and are certified to inspect, verify, and send the right component to you.
+                                        </li>
+                                        <li style="font-size: 16px;"><i class="bi bi-5-circle"></i> Enhanced Reliability
+                                            – We uphold the highest safety and performance standards, ensuring enhanced
+                                            durability and operational efficiency for every component supplied.</li>
+                                    </ul>
+                                    <p>At Leeds Aerospace, quality isn’t just a standard—it’s a commitment.</p>
+                                    <h2> Related Documents: </h2>
+                                    <ul class="point-order">
+                                        <li>
+                                            <i class="bi bi-check2-all"></i>
+                                            <a href="https://approval-management-data-s3.s3.ap-south-1.amazonaws.com/images/Leeds+Aerospace+Certificates/LEEDS+DWC+ASA+Member+Certificate-20239-22334+(1)+(1).pdf" target="_blank" rel="noopener noreferrer">ASA
+                                                MEMBERSHIP</a>
+                                        </li>
+                                        <li>
+                                            <i class="bi bi-check2-all"></i>
+                                            <a href="https://approval-management-data-s3.s3.ap-south-1.amazonaws.com/images/Leeds+Aerospace+Certificates/LEEDS+DWC+-+ISO+9001+-+2024+-+2025_+(2)+(1).pdf" target="_blank" rel="noopener noreferrer">ISO 9001:
+                                                2015</a>
+                                        </li>
+                                        <li>
+                                            <i class="bi bi-check2-all"></i>
+                                            <a href="https://approval-management-data-s3.s3.ap-south-1.amazonaws.com/images/Leeds+Aerospace+Certificates/LEEDS+AEROSPACE+DWC+-+ASA+100+AC+0056B+ACCREDITATION.pdf" target="_blank" rel="noopener noreferrer">ASA 100
+                                                ACCREDITATION</a>
+                                        </li>
+                                    </ul>
+
+
+
+
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Sidebar  -->
+                    <div class="col-lg-3 col-md-4 p-0 mt-5 mt-md-0">
+
+                        <div class="sidebar">
+
+
+
+
+                            <div class="widget widget_block">
+                                <div class="wp-block-group__inner-container">
+                                    <h2 class="widget-title">Blogs</h2>
+                                    <ul class="wp-block-latest-posts__list wp-block-latest-posts">
+                                        <li>
+                                            <div class="latest-posts-image">
+                                                <img src="assets/images/home/mro middle east.jpg" alt="img">
+                                            </div>
+                                            <div class="latest-posts-content">
+                                                <h5><a href="blog.html">Proudly exhibiting at MRO Middle East 2025, taking place on February 10-11 at Dubai World Trade Centre.</a></h5>
+                                                <h6>10/02/2025</h6>
+                                            </div>
+                                        </li>
+                                       
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- end widget -->
+
+                           
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- End Quality Details Content -->
+
+    </main>
+    
+    <section class="accreditation-section" style="padding: 50px 50px; background-color: #f9f9f9;">
+        <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+            <div class="section-header" style="text-align: center; margin-bottom: 40px;">
+                <span style="display: block; color: #ef333f; font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">
+                    ACCREDITATIONS
+                </span>
+                <h2 style="font-size: 2em; font-weight: bold; color: #333;">
+                    Our Certifications Ensure Quality and Reliability in Aviation
+                </h2>
+            </div>
+            <div class="accreditation-columns" style="display: flex; flex-wrap: wrap; gap: 20px;">
+                <!-- Single Column Start -->
+                <div class="accreditation-item"
+                    style="flex: 1 1 calc(33.333% - 20px); background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+                    <div style="text-align: center; margin-bottom: 15px;">
+                        <img src="./assets/images/about/Screenshot (94).png" alt="ASA Membership"
+                            style="width: 190px; height: 190px; max-width: 100%; height: auto;">
+                    </div> <br>
+                    <h4
+                        style="font-size: 1.2em; font-weight: bold; color: #333; text-align: center; margin-bottom: 10px;">
+                        <a href="about.html" style="text-decoration: none; color:  #ef333f;">ASA MEMBERSHIP</a>
+                    </h4>
+                    <p style="font-size: 0.9em; color: #666; text-align: justify;">
+                        <strong>Leeds Aerospace</strong> is a proud regular member of the Aviation Suppliers Association
+                        (ASA). ASA has been recognized by the Federal Aviation Administration (FAA) for quality
+                        assurance measures that affect the aviation parts supply industry.
+                    </p>
+                </div>
+                <!-- Single Column End -->
+
+                <!-- Single Column Start -->
+                <div class="accreditation-item"
+                    style="flex: 1 1 calc(33.333% - 20px); background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+                    <div style="text-align: center; margin-bottom: 15px;">
+                        <img src="./assets/images/about/iso accred.png" alt="ISO Certification"
+                            style="width: 190px; height: 190px; max-width: 100%; height: auto;">
+                    </div>
+                    <h4
+                        style="font-size: 1.2em; font-weight: bold; color: #333; text-align: center; margin-bottom: 10px;">
+                        <a href="about.html" style="text-decoration: none; color:  #ef333f;">ISO 9001: 2015</a>
+                    </h4>
+                    <p style="font-size: 0.9em; color: #666; text-align: justify;">
+                        <strong>Leeds Aerospace</strong> is proud to hold ISO 9001:2015 Certification demonstrating its
+                        commitment to quality and industry standards. ISO 9001 is a globally recognized standard for
+                        quality management.
+                    </p>
+                </div>
+                <!-- Single Column End -->
+
+                <!-- Single Column Start -->
+                <div class="accreditation-item"
+                    style="flex: 1 1 calc(33.333% - 20px); background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+                    <div style="text-align: center; margin-bottom: 15px;">
+                        <img src="./assets/images/about/Screenshot (95).png" alt="ASA Accreditation"
+                            style="width: 150px; height: auto; max-width: 100%;">
+                    </div>
+
+                    <h4
+                        style="font-size: 1.2em; font-weight: bold; color: #333; text-align: center; margin-bottom: 10px;">
+                        <a href="about.html" style="text-decoration: none; color: #ef333f;">ASA 100 ACCREDITATION</a>
+                    </h4>
+                    <p style="font-size: 0.9em; color: #666; text-align: justify;">
+                        <strong>Leeds Aerospace</strong> accredited with ASA-100, further underscoring its commitment to meeting the rigorous standards set by the aerospace industry for quality and reliability.
+                    </p>
+                </div>
+                <!-- Single Column End -->
+            </div>
+        </div>
+    </section>
+
+    <style>
+        #auth-link {
+            color: #ffffff; /* Change text color */
+            font-weight: 600; 
+            padding-right: 55px;
+        }
+
+    </style>
+    <br><br><br><br><br><br>
+    <!-- Footer -->
+
+    <div id="footer-container"></div>
+
+    <div class="totop">
+        <a href="#"><i class="bi bi-chevron-up"></i></a>
+    </div>
+
+    <script type="module" src="assets/js/header.js"></script>
+    <!-- Core JS -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+
+    <!-- Framework -->
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <!-- WOW Scroll Effect -->
+    <script src="plugins/wow/wow.min.js"></script>
+
+    <!-- Swiper Slider -->
+    <script src="plugins/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Odometer Counter -->
+    <script src="plugins/odometer/appear.js"></script>
+    <script src="plugins/odometer/odometer.js"></script>
+
+    <!-- Fancybox -->
+    <script src="plugins/fancybox/jquery.fancybox.min.js"></script>
+
+    <!-- Flatpickr -->
+    <script src="plugins/flatpickr/flatpickr.min.js"></script>
+
+    <!-- Nice Select -->
+    <script src="plugins/nice-select/jquery.nice-select.min.js"></script>
+
+    <!-- Theme Custom JS -->
+    <script src="assets/js/theme.js"></script>
+    <script>
+        window.addEventListener("load", function () {
+            setTimeout(function () {
+                document.getElementById("preloader").style.display = "none";
+            }, 50000); // Adjust time in milliseconds (5000ms = 5 seconds)
+        });
+    </script>
+
+    <script type="module" src="assets/js/chatbot.js"> </script>
+    <script type="module" src="assets/js/index.js"> </script>
+</body>
+
+</html>

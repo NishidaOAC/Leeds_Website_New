@@ -1,0 +1,34 @@
+<!-- parts-result.html -->
+<script type="text/template" id="part-template">
+    <div class="card mb-3 part-card border-danger shadow-sm" onclick='showConditionDetail({{jsonData}})'>
+        <div class="card-body bg-white text-dark">
+            <div class="row gx-3 align-items-center">
+                <div class="col-md-2">
+                    {{#if imageUrl}}
+                        <img src="{{imageUrl}}" alt="{{partNumber}}" 
+                            class="img-fluid rounded border border-secondary" style="max-height: 80px; object-fit: contain;">
+                    {{else}}
+                        <div class="bg-light d-flex align-items-center justify-content-center rounded border border-secondary" style="height: 80px;">
+                            <i class="bi bi-box-seam text-muted" style="font-size: 2rem;"></i>
+                        </div>
+                    {{/if}}
+                </div>
+                <div class="col-md-6">
+                    {{#if partNumber}}<h6 class="card-title mb-1 text-danger fw-bold">{{partNumber}}</h6>{{/if}}
+                    <p class="text-muted mb-2 small">
+                        <span class="condition-badge ms-2 badge bg-secondary">{{condition}}</span>
+                    </p>
+                    {{#if description}}<p class="card-text small text-gray-600 mb-0">{{description}}</p>{{/if}}
+                </div>
+                <div class="col-md-4 text-end">
+                    <span class="badge availability-badge bg-{{quantityColor}}">
+                        <i class="bi bi-box-seam me-1"></i> {{quantity}} available
+                    </span>
+                    {{#if category}}<div class="category-badge mt-2">
+                        <span class="badge bg-light text-dark border">{{category}}</span>
+                    </div>{{/if}}
+                </div>
+            </div>
+        </div>
+    </div>
+</script>
